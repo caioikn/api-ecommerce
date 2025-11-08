@@ -1,0 +1,9 @@
+package br.gov.caixa.api_ecommerce.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+import br.gov.caixa.api_ecommerce.model.Pedido;
+
+@Repository
+public interface PedidoRepository extends JpaRepository<Pedido, Long> {}
